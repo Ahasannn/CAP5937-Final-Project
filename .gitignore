@@ -1,0 +1,6 @@
+# The public course repository contains source code and setup instructions.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/*.py
